@@ -5,7 +5,7 @@ Gestion de versiones de mis superheroes favoritos
 
 Este primer ejercicio persigue los siguientes objetivos:
 
-** Aprender la herramienta GitHub
-** Aprender a gestionar versiones
-** Mostrar quienes son mis superheroes favoritos
+* Aprender la herramienta GitHub
+ Aprender a gestionar versiones
+ Mostrar quienes son mis superheroes favoritos
 
